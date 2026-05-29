@@ -1,0 +1,456 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Verdana ;
+}
+header{
+    background-color: (35, 45, 57, 0.8);
+    width: 100%;
+}
+.container{
+    width: min(90%,  1120px);
+    margin-inline: auto;
+}
+
+header{
+      background-color: #262726;
+       height: 5rem;
+       position: sticky;
+       width: 100%;
+       gap: 20pc;
+}
+.container h1{
+    color: #ffffff;
+}
+.container h1 span{
+    color: #ed563b;
+}
+img {
+    width: 100px;
+    height: 100px;
+}
+.all-menu{
+    height: 100%;
+   
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu-links{
+    display: flex;
+    gap: 20px;
+}
+.menu-links li{
+   list-style: none;
+    
+}
+ a {
+   text-decoration: none;
+   display: flex;
+   color: #ffffff;
+    
+}
+.menu-links li a:hover {
+   
+   color: #ed563b;
+    
+}
+.btn{
+    padding: 20px 20px;
+    background-color: #ed563b;
+    border-radius: 10px;
+    color: #ffffff;
+    
+    
+}
+.btn:hover{
+   background-color: #ae5647;
+}
+
+.btn a:hover{
+   color:#ed563b;
+}
+
+.hero-section{
+    background: linear-gradient(rgba(22, 22, 22, 0.7),rgba(0,0,0,0.7)),url(https://media.istockphoto.com/id/926396692/photo/muscular-back-of-young-bodybuilder-training.webp?a=1&b=1&s=612x612&w=0&k=20&c=7e1WBq9M2vVRAtLammUzlpk6yzNNl-DoeyA_R_TAoII=) center/ cover no-repeat;
+    height: calc(100vh - 5rem);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.hero{
+   text-align: center;
+   color: white;
+}
+.hero h1{
+  font-size: 6rem;
+  text-transform: uppercase;
+}
+
+.hamber{
+    display: none;
+}
+
+.container .program1{
+    display: flex;
+    flex-direction: column;
+    margin: 50px;
+    justify-content: center;
+    align-items: center;
+
+    
+}
+
+
+.container .program1 h1{
+    color: #262726;
+   
+    font-size: 3.4rem;
+    
+}
+.container .program1 p{
+    color: #262726;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  text-align: center;
+    font-size: 2rem;
+    
+}
+.boxes{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+      margin-bottom: 13rem;
+}
+.boxes .box{
+    display:flex;
+   justify-content: center;
+   align-items: center;
+
+    gap:20px;
+   
+}
+
+.boxes .box h1{
+ color:#262726;
+
+   
+}
+.boxes .box span{
+ color:#f36106;
+   
+}
+.foon{
+     background: linear-gradient(rgba(77, 75, 75, 0.7),rgba(63, 62, 62, 0.7)),url(https://templatemo.com/templates/templatemo_548_training_studio/assets/images/cta-bg.jpg) center/ cover no-repeat;
+    height: calc(100vh - 5rem);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 500px;
+   padding: 1rem;
+   margin-top: rem;
+   
+}
+.foon1{
+   height: 350px;
+   /* margin-top: 1rem; */
+   justify-content: center;
+   align-items: center;
+   padding: 3rem;
+   display: flex;
+   flex-direction: column;
+}
+   .foon1 h1{
+    font-size: 5rem;
+    margin: 20px;
+   }
+   .foon1 p{
+  color: #ffffff;
+  font-size: 2rem;
+  text-align: center;
+  margin: 40px;
+   }
+   .Classes{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+    
+   } .Classes h1{
+    color: #262726;
+    font-size: 2.5rem;
+   }
+   .Classes p{
+    color: #262726;
+    font-size:21px;
+    text-align: center;
+    margin: 40px;
+   } 
+   /* note */
+ 
+/* Main Grid */
+.training{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 40px;
+}
+
+
+/* Left Side */
+.left{
+    display: grid;
+    gap: 20px;
+}
+
+
+.box01 a{
+    background: rgb(255, 255, 255);
+    padding: 35px;
+    border-radius: 8px;
+    font-size: 20px;
+    font-weight: bold;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+    color: #ed563b;
+}
+
+.active{
+    color: #f25c3b;
+}
+
+.left button{
+    padding: 20px;
+    border: none;
+    background: #f25c3b;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Right Side */
+.right{
+    display: grid;
+    gap: 20px;
+}
+
+.right img{
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+}
+
+.right h1{
+    background: #f25c3b;
+    color: white;
+    display: inline-block;
+    padding: 10px 20px;
+    width: fit-content;
+}
+
+.right p{
+    color: #666;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+.right a{
+    width: fit-content;
+    padding: 15px 25px;
+    background: #f25c3b;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+  .soon{
+ background: linear-gradient(rgba(77, 75, 75, 0.7),rgba(63, 62, 62, 0.7)),url(https://templatemo.com/templates/templatemo_548_training_studio/assets/images/schedule-bg.jpg) center/ cover no-repeat;
+    height: calc(100vh - 5rem);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 600px;
+   padding: 1rem;
+   margin-top:2 rem;
+   display: flex;
+   flex-direction: column;
+   color: aliceblue;
+  }
+  .soon h1{
+    margin-top: 10px;
+    padding: 10px;
+  }
+  .days{
+    padding: 20px;
+    font-size: 20px;
+    margin:30px ;
+  }
+th, td{  
+    
+    padding: 20px;
+     
+}
+
+    table, th, td {
+  border: 1px solid rgb(255, 255, 255);
+    border-collapse: collapse;
+   
+
+}
+
+.Expert1{
+  display: flex;
+  padding: 20px;
+ 
+}
+.Expert2{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+   box-shadow: 10px 1px 2px rgba(72, 72, 72,0.1);
+    border-radius: 20px;
+  
+
+}
+.Expert2 img{
+    width: 100%;
+    height: 100%;
+    
+}
+.Expert2 h1{
+    color: #262726;
+    font-size: rem;
+    padding: 5px;
+}
+.flex{
+    display: flex;
+    gap: 30px;
+  
+    align-items: center;
+}
+.login{
+    background-color: #ed563b;
+    width:900px;
+    height: 450px;
+   border: 10px;
+}
+
+.login input{
+    width: 40%;
+    padding: 10px;
+    font-size: x-large;
+    margin: 15px 10px;
+  
+}.textarea{
+   font-weight: 400;
+}
+
+footer{
+    background-color: #323131;
+    width: 100%;
+    height: 70px;
+    color: #ffffff;
+  text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* mobile resposive */
+@media(max-width:720px){
+    .hide{
+        display: none;
+    }
+    .menu-links{
+         display: none;
+    }
+     .hamber {
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       width: 50px;
+       height: 50px;
+       position: absolute;
+        color: white;
+        top: 7%;
+        right: 5%;
+     transform: translateX(0%);
+    transition: transform 350ms ease-in-out;
+
+    }
+     .mobile-menu[data-visible="false"] {
+        transform: translateX(100%);
+    }
+
+    .hamber i [data-visible="true"]{
+        display: block;
+    }
+
+    .hamber i[data-visible="false"]{
+        display: none;
+    }.boxes{
+        grid-template-columns: 1fr;
+     
+    }
+
+   .foon{
+    margin: 0%;
+    padding: 0%;
+   }
+   .foon1{
+    margin: 0%;
+    padding: 0%;
+    justify-content: center;
+    align-items: center;
+   }
+ 
+    .foon1 h1{
+  
+    font-size: 2.2rem;  
+    width: 400px;
+   justify-content: center;
+   align-items: center;
+    }
+    .foon1 p{
+    font-size: 1rem;
+    width: 400px;
+    }
+    .Classes  {
+         display: flex;
+         flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        font-size: 0.9rem;
+   
+        
+    } .Classes h1{
+    color: #262726;
+        padding: 20px;
+    }
+ .training{
+    display: grid;
+    grid-template-columns: 1fr ;
+    gap: 20px;
+}
+    .right h1{
+    background: #f25c3b;
+    color: white;
+    font-size: 30px;
+}
+}
+   
